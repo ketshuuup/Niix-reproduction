@@ -1,0 +1,7 @@
+does-functional-package-management-enable-reproducible-builds-at-scale/
+logs/
+nvc_cmp/
+sauvegarde/
+*.avant_*.csv
+*.sauvegarde.csv
+*_sauvegarde.csv

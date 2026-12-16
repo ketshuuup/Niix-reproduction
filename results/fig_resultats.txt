@@ -1,0 +1,18 @@
+                   n  nr        pct
+eco                                
+rubyPackages__    23   0   0.000000
+vimPlugins        21   0   0.000000
+pythonPackages   244   2   0.819672
+emacsPackages    118   1   0.847458
+perlPackages      93   2   2.150538
+base             304  16   5.263158
+linuxKernel       30   7  23.333333
+haskellPackages  126  68  53.968254
+verdict
+reproducible        1038
+non_reproducible     116
+drv_different         19
+trop_lourd            14
+timeout               12
+autre_erreur           1
+Name: count, dtype: int64

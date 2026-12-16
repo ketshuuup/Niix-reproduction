@@ -1,0 +1,83 @@
+27 paquets drv_different
+
+linuxKernel.packages.linux_5_10_hardened.hyperv-daemons.x86_64-linux auteurs=reproducible
+    drv auteurs : hyperv-daemons-5.10.177.drv
+    drv moi     : hyperv-daemons-5.10.177.drv!bin
+theLoungePlugins.plugins.shortcuts.x86_64-linux              auteurs=buildable   
+    drv auteurs : thelounge-plugin-shortcuts-1.1.1.drv
+    drv moi     : thelounge-plugin-shortcuts-1.1.1.drv
+python310Packages.hvplot.x86_64-linux                        auteurs=buildable   
+    drv auteurs : python3.10-hvplot-0.8.2.drv
+    drv moi     : python3.10-hvplot-0.8.2.drv
+python310Packages.panel.x86_64-linux                         auteurs=buildable   
+    drv auteurs : python3.10-panel-0.14.3.drv
+    drv moi     : python3.10-panel-0.14.3.drv
+plasma5Packages.libgravatar.x86_64-linux                     auteurs=buildable   
+    drv auteurs : libgravatar-23.04.0.drv
+    drv moi     : libgravatar-23.04.0.drv
+python310Packages.libmodulemd.x86_64-linux                   auteurs=reproducible
+    drv auteurs : libmodulemd-2.14.0.drv
+    drv moi     : libmodulemd-2.14.0.drv!py
+python311Packages.librepo.x86_64-linux                       auteurs=reproducible
+    drv auteurs : librepo-1.15.1.drv
+    drv moi     : librepo-1.15.1.drv!py
+docker-compose-language-service.x86_64-linux                 auteurs=buildable   
+    drv auteurs : docker-compose-language-service-0.1.3.drv
+    drv moi     : docker-compose-language-service-0.1.3.drv
+newman.x86_64-linux                                          auteurs=buildable   
+    drv auteurs : newman-5.3.2.drv
+    drv moi     : newman-5.3.2.drv
+firefoxPackages.firefox-beta.x86_64-linux                    auteurs=buildable   
+    drv auteurs : firefox-beta-unwrapped-113.0b4.drv
+    drv moi     : firefox-beta-unwrapped-113.0b4.drv
+python310Packages.spacy-transformers.x86_64-linux            auteurs=buildable   
+    drv auteurs : python3.10-spacy-transformers-1.2.3.drv
+    drv moi     : python3.10-spacy-transformers-1.2.3.drv
+libuchardet.x86_64-linux                                     auteurs=reproducible
+    drv auteurs : uchardet-0.0.8.drv
+    drv moi     : uchardet-0.0.8.drv!bin
+cockpit.x86_64-linux                                         auteurs=buildable   
+    drv auteurs : cockpit-287.drv
+    drv moi     : cockpit-287.drv
+globalprotect-openconnect.x86_64-linux                       auteurs=buildable   
+    drv auteurs : globalprotect-openconnect-1.4.9.drv
+    drv moi     : globalprotect-openconnect-1.4.9.drv
+skrooge.x86_64-linux                                         auteurs=buildable   
+    drv auteurs : skrooge-2.28.0.drv
+    drv moi     : skrooge-2.28.0.drv
+python310Packages.magicgui.x86_64-linux                      auteurs=buildable   
+    drv auteurs : python3.10-magicgui-0.5.1.drv
+    drv moi     : python3.10-magicgui-0.5.1.drv
+mdevd.x86_64-linux                                           auteurs=reproducible
+    drv auteurs : mdevd-0.1.6.2.drv
+    drv moi     : mdevd-0.1.6.2.drv!bin
+gitlab.x86_64-linux                                          auteurs=buildable   
+    drv auteurs : gitlab-15.11.0.drv
+    drv moi     : gitlab-15.11.0.drv
+python311Packages.nbsmoke.x86_64-linux                       auteurs=buildable   
+    drv auteurs : python3.11-nbsmoke-0.6.0.drv
+    drv moi     : python3.11-nbsmoke-0.6.0.drv
+libsForQt5.kiconthemes.x86_64-linux                          auteurs=reproducible
+    drv auteurs : kiconthemes-5.105.0.drv
+    drv moi     : kiconthemes-5.105.0.drv!bin
+peertube.x86_64-linux                                        auteurs=buildable   
+    drv auteurs : peertube-5.0.0.drv
+    drv moi     : peertube-5.0.0.drv
+plasma5Packages.libksysguard.x86_64-linux                    auteurs=buildable   
+    drv auteurs : libksysguard-5.27.4.drv
+    drv moi     : libksysguard-5.27.4.drv!bin
+libserdes.x86_64-linux                                       auteurs=reproducible
+    drv auteurs : libserdes-6.2.0.drv
+    drv moi     : libserdes-6.2.0.drv!dev
+wasm-bindgen-cli.x86_64-linux                                auteurs=buildable   
+    drv auteurs : wasm-bindgen-cli-0.2.84.drv
+    drv moi     : wasm-bindgen-cli-0.2.84.drv
+fixup_yarn_lock.x86_64-linux                                 auteurs=buildable   
+    drv auteurs : fixup_yarn_lock.drv
+    drv moi     : fixup_yarn_lock.drv
+plasma5Packages.tokodon.x86_64-linux                         auteurs=buildable   
+    drv auteurs : tokodon-23.04.0.drv
+    drv moi     : tokodon-23.04.0.drv
+gusb.x86_64-linux                                            auteurs=reproducible
+    drv auteurs : gusb-0.3.10.drv
+    drv moi     : gusb-0.3.10.drv!bin

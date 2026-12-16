@@ -1,0 +1,33 @@
+lignes fusionnées : 1210 | strates : {'uniforme': 1200, 'buildable': 10}
+paquets de l'échantillon aléatoire traités : 1200 sur 1200
+
+=== Verdicts ===
+verdict         autre_erreur  drv_different  non_reproducible  reproducible  timeout  trop_lourd   All
+statut_auteurs                                                                                        
+buildable                  0             19               114             0        4           5   142
+reproducible               1              0                 2          1038        8           9  1058
+All                        1             19               116          1038       12          14  1200
+
+Paquets comparables : 1154 (96.2 %)
+Non comparables : {'drv_different': 19, 'trop_lourd': 14, 'timeout': 12, 'autre_erreur': 1}
+Accord avec les auteurs : 1152/1154 = 99.83 %  (IC95 Wilson : 99.4 à 100.0 %)
+Non reproductibles chez nous : 116/1154 = 10.05 %  (IC95 Wilson : 8.4 à 11.9 %)
+Non reproductibles chez les auteurs (mêmes paquets) : 114/1154 = 9.88 %  (IC95 Wilson : 8.3 à 11.7 %)
+Référence : 11,98 % de buildable dans la population (6 764 / 56 463)
+
+=== Désaccords ===
+                                              attr statut_auteurs           verdict  duree_s
+230                               nvc.x86_64-linux   reproducible  non_reproducible      164
+701  linuxPackages-libre.virtio_vmmci.x86_64-linux   reproducible  non_reproducible       24
+
+=== Par écosystème (paquets comparables) ===
+                   n  non_repro  % non repro
+eco                                         
+base             304         16          5.3
+pythonPackages   244          2          0.8
+haskellPackages  126         68         54.0
+emacsPackages    118          1          0.8
+perlPackages      93          2          2.2
+linuxKernel       30          7         23.3
+rubyPackages__    23          0          0.0
+vimPlugins        21          0          0.0
