@@ -6,3 +6,4 @@ sauvegarde/
 *.sauvegarde.csv
 *_sauvegarde.csv
 docker_output/
+docker_output/
