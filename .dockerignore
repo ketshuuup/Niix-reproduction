@@ -1,0 +1,9 @@
+does-functional-package-management-enable-reproducible-builds-at-scale/
+logs/
+nvc_cmp/
+sauvegarde/
+docker_output/
+.git/
+*.pdf
+*.aux
+*.log
